@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h2 class="title">Match Odds</h2>
+
+<h3 style="color:white;text-align:center;">
+Balance: ₹ <span id="balance">1000</span>
+</h3>
+
+<div class="match">
+    <p>Kolkata Knight Riders</p>
+    <input type="number" id="amt1" placeholder="Enter Amount">
+    <button class="back" onclick="bet('KKR', 'BACK', 1.85, 'amt1')">BACK 1.85</button>
+    <button class="lay" onclick="bet('KKR', 'LAY', 1.86, 'amt1')">LAY 1.86</button>
+</div>
+
+<div class="match">
+    <p>Sunrisers Hyderabad</p>
+    <input type="number" id="amt2" placeholder="Enter Amount">
+    <button class="back" onclick="bet('SRH', 'BACK', 2.16, 'amt2')">BACK 2.16</button>
+    <button class="lay" onclick="bet('SRH', 'LAY', 2.18, 'amt2')">LAY 2.18</button>
+</div>
+
+<button onclick="resetBalance()" style="display:block;margin:10px auto;">Reset Balance</button>
+<button class="logout" onclick="logout()">Logout</button>
+
+<!-- 📊 HISTORY SECTION -->
+<h3 style="color:white;text-align:center;">Bet History</h3>
+<ul id="history" style="background:white;margin:20px;padding:10px;border-radius:10px;"></ul>
+
+<script src="script.js"></script>
+
+</body>
+</html>
